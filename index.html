@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Valentine Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <div class="img__">
+
+    </div>
+    <h2> <i> Hey Srushti </i></h2>
+    <h1>Will you be my Valentine ? </h1>
+
+    <div class="button-area">
+      <button id="btnpro">NO</button>
+      <a href="love.html">
+          
+        <button id="yesBtn" >YES</button>
+
+    </a>
+    </div>
+  </div>
+
+ <script>
+  const noBtn = document.getElementById("btnpro");
+  const area = document.querySelector(".button-area");
+
+  function moveButton() {
+    const maxX = area.clientWidth - noBtn.offsetWidth;
+    const maxY = area.clientHeight - noBtn.offsetHeight;
+
+    const randomX = Math.floor(Math.random() * maxX);
+    const randomY = Math.floor(Math.random() * maxY);
+
+    noBtn.style.left = randomX + "px";
+    noBtn.style.top = randomY + "px";
+  }
+
+  // Run away on hover
+  noBtn.addEventListener("mouseover", moveButton);
+
+  // Run away on click attempt 😈
+  noBtn.addEventListener("mousedown", (e) => {
+    e.preventDefault(); // stops clicking
+    moveButton();
+  });
+
+  // Extra evil: run when mouse gets close
+  area.addEventListener("mousemove", (e) => {
+    const rect = noBtn.getBoundingClientRect();
+    const distX = Math.abs(e.clientX - (rect.left + rect.width / 2));
+    const distY = Math.abs(e.clientY - (rect.top + rect.height / 2));
+
+    if (distX < 60 && distY < 40) {
+      moveButton();
+    }
+  });
+
+  
+
+
+</script>
+</body>
+</html>

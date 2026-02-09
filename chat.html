@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Catch Me If You Can</title>
+
+  <style>
+    body {
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: #0f172a;
+      font-family: Arial, sans-serif;
+    }
+
+    .container {
+      position: relative;
+      width: 500px;
+      height: 350px;
+      border: 2px dashed #38bdf8;
+      border-radius: 15px;
+    }
+
+    button {
+      position: absolute;
+      padding: 15px 30px;
+      font-size: 18px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      background: #22c55e;
+      color: white;
+      transition: 0.2s ease;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+    <button id="runBtn">Catch Me 😈</button>
+  </div>
+
+  <script>
+    const button = document.getElementById("runBtn");
+    const container = document.querySelector(".container");
+
+    button.addEventListener("mouseover", () => {
+      const maxX = container.clientWidth - button.offsetWidth;
+      const maxY = container.clientHeight - button.offsetHeight;
+
+      const randomX = Math.floor(Math.random() * maxX);
+      const randomY = Math.floor(Math.random() * maxY);
+
+      button.style.left = randomX + "px";
+      button.style.top = randomY + "px";
+    });
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,73 @@
+* {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family:cursive;
+      font-weight: 200;
+    }
+
+    body {
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: pink;
+    }
+
+    .container {
+      height: 500px;
+      width: 450px;
+      background: white;
+      border-radius: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px,
+                  rgba(60, 64, 67, 0.15) 0px 2px 6px 2px;
+      position: relative;
+    }
+
+    h1 {
+      text-align: center;
+    }
+
+    .button-area {
+      position: relative;
+      width: 250px;
+      height: 120px;
+      margin-top: 20px;
+    }
+
+    button {
+      height: 50px;
+      width: 80px;
+      border-radius: 20px;
+      border: none;
+      cursor: pointer;
+      font-size: 16px;
+      transition: 0.15s ease;
+    }
+
+    #yesBtn {
+      position: absolute;
+      right: 0;
+      top: 35px;
+      background: #22c55e;
+      color: white;
+    }
+
+    #btnpro {
+      position: absolute;
+      left: 0;
+      top: 35px;
+      background: #ef4444;
+      color: white;
+    }
+    .img__{
+        background-image: url("img2.png");
+        height: 350px;
+        width: 350px;
+        position: ;
+        background-size: cover;
+    }
